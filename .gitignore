@@ -1,0 +1,15 @@
+# 运行产物与缓存
+out/
+work/
+__pycache__/
+*.pyc
+last_session.json
+
+# 视频与开发用图
+*.MOV
+*.mp4
+workgrid_*.png
+.screenshots/
+
+# 第三方剪映辅助工具（二进制，非本仓库源码）
+tools/
